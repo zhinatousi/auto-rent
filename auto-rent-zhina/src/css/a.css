@@ -1,0 +1,15 @@
+#menu:checked ~ .mega-menu {
+    right: 0;
+    top: 0;
+    transition: 500ms;
+}
+#close:checked ~ .mega-menu {
+    right: -100%;
+    transition: 500ms;
+}
+.background-1 {
+    background-image: url(../images-PLP/header/img-1.jpg);
+}
+.background-2 {
+    background-image: url(../images-about/img-1.png);
+}
